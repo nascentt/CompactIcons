@@ -1,0 +1,23 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.nascentt.compacticonscommunity'
+    compileSdk 37
+
+    defaultConfig {
+        applicationId 'com.nascentt.compacticonscommunity'
+        minSdk 23
+        targetSdk 36
+        versionCode 1
+        versionName '0.1.0-preview'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+// This is a clean-room native Android application: no external runtime libraries.
