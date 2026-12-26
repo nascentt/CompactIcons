@@ -25,7 +25,7 @@ jobs:
       - name: Validate source metadata
         run: python3 tools/validate_project.py
       - name: Build debug APK
-        run: ./gradlew --no-daemon assembleDebug
+        run: bash ./gradlew --no-daemon assembleDebug
       - name: Upload preview APK
         uses: actions/upload-artifact@v4
         with:
